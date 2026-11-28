@@ -1,0 +1,14 @@
+Insights and Recommendations:
+Based on your analysis, provide at least two actionable insights or recommendations for the Marketing team.
+
+
+1. The marketing team can prioritise cleaning effectiveness in marketing messages.
+This is because cleaning performance is strongly associated with good product opinion, as consumers who believe 
+the detergent cleans clothes thoroughly tend to give it a higher overall rating (Pearson correlation = 0.670).
+
+
+2. The marketing team can also use fragrance and convenience as supporting selling points.
+Fragrance and convenience-related attributes also show positive relationships with overall product opinion. Hence, 
+the marketing team can use these attributes as bonus factors to stand out and make the product more appealing from 
+its competitors. 
+
